@@ -1,0 +1,11 @@
+# define the list of repos to archive as a list of git URLs (currently only SSH is supported)
+repo_list:
+  - git_url_here
+
+# define the archive location as a relative path to the current working directory or an absolute path
+archive_location: data
+
+# define if the archive date should be used as an intermediate folder in the archive location (e.g. data/2024-06-01/repo_name.zip)
+use_archive_date: true
+
+
